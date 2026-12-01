@@ -1,5 +1,5 @@
 import "./MovieDetails.css";
-import { useParams,useNavigate } from "react-router-dom";
+import { useParams, useNavigate, Link } from "react-router-dom";
 import movies from "../../data/movies.json";
 import movieImages from "../../data/movieImages";
 
@@ -8,6 +8,15 @@ const MovieDetails = () => {
     const navigate = useNavigate();
 
     const movie = movies.find((movie) => movie.id === Number(id));
+    if (!movie) {
+        return (
+            <div className="not-found">
+                <h1>Movie not found</h1>
+                <p>This movie doesn't exist or may have been removed.</p>
+                <Link to="/">Back to Home</Link>
+            </div>
+        );
+    }
 
     return (
         <div className="movie-details">

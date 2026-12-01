@@ -4,15 +4,15 @@ import "./Navbar.css";
 const Navbar = () => {
   return (
     <nav className="navbar">
-      <h2 className="logo">MovieBook</h2>
+      <Link to="/" className="logo">MovieBook</Link>
 
       <div className="nav-links">
         <Link to="/">Home</Link>
+
         <Link to="/">Movies</Link>
         <Link to="/">Theatres</Link>
-      </div>
 
-      <button className="menu-btn">☰</button>
+      </div>
     </nav>
   );
 };

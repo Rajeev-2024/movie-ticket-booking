@@ -87,6 +87,10 @@ const SeatSelection = () => {
         ))}
       </div>
 
+      <p className="price-note">
+        Rows A–B: ₹{getSeatPrice("A1")} • Rows C–D: ₹{getSeatPrice("C1")}
+      </p>
+
       <div className="selected-info">
         <div className="seat-legend">
           <div>
@@ -105,6 +109,7 @@ const SeatSelection = () => {
           </div>
         </div>
         <p>Selected Seats: {selectedSeats.join(", ") || "None"}</p>
+        <p className="running-total">Ticket Price: ₹{ticketPrice}</p>
         <button
           className="continue-btn"
           onClick={() => {

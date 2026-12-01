@@ -1,5 +1,5 @@
 import "./BookingSummary.css";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate, Navigate } from "react-router-dom";
 import movies from "../../data/movies.json";
 import theatres from "../../data/theatres.json";
 
@@ -16,6 +16,10 @@ const BookingSummary = () => {
         theatreId,
         ticketPrice
     } = location.state || {};
+
+    if (!location.state) {
+        return <Navigate to="/" replace />;
+    }
 
     const convenienceFee = Math.round(ticketPrice * 0.1);
     const total = ticketPrice + convenienceFee;

@@ -1,5 +1,5 @@
 import "./BookingConfirmation.css";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate, Navigate } from "react-router-dom";
 import movies from "../../data/movies.json";
 import theatres from "../../data/theatres.json";
 import { useState } from "react";
@@ -29,6 +29,10 @@ const BookingConfirmation = () => {
     const [bookingId] = useState(
         "MB" + Math.floor(100000 + Math.random() * 900000)
     );
+
+    if (!location.state) {
+        return <Navigate to="/" replace />;
+    }
 
     return (
         <div className="booking-confirmation">

@@ -1,5 +1,5 @@
 import "./Home.css";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import MovieCard from "../../components/MovieCard/MovieCard";
 import movies from "../../data/movies.json";
 import movieImages from "../../data/movieImages";
@@ -8,6 +8,7 @@ const Home = () => {
 
     const [search, setSearch] = useState("");
     const [genre, setGenre] = useState("All");
+    const moviesRef = useRef(null);
 
     return (
         <div className="home">
@@ -15,10 +16,16 @@ const Home = () => {
             <section className="hero">
                 <h1>Book Your Movie Experience</h1>
                 <p>Movies, theatres and tickets — all in one place.</p>
-                <button>Explore Movies</button>
+                <button
+                    onClick={() =>
+                        moviesRef.current.scrollIntoView({ behavior: "smooth" })
+                    }
+                >
+                    Explore Movies
+                </button>
             </section>
 
-            <section className="movies-section">
+            <section className="movies-section" ref={moviesRef}>
                 <h2>Now Showing</h2>
                 <input
                     type="text"

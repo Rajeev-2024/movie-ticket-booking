@@ -1,6 +1,6 @@
 import "./Payment.css";
 import { useState } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate, Navigate } from "react-router-dom";
 
 const Payment = () => {
     const location = useLocation();
@@ -15,6 +15,10 @@ const Payment = () => {
         movieId,
         theatreId
     } = location.state || {};
+
+    if (!location.state) {
+        return <Navigate to="/" replace />;
+    }
 
     return (
         <div className="payment">
