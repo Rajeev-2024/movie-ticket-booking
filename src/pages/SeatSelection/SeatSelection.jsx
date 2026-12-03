@@ -14,7 +14,7 @@ const SeatSelection = () => {
     selectedDate
   } = location.state || {
     selectedTime: "",
-    selectedDate: ""
+    selectedDate: null
   };
 
   const seats = [

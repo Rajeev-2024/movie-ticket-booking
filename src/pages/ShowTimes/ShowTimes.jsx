@@ -2,28 +2,22 @@ import "./ShowTimes.css";
 import theatres from "../../data/theatres.json";
 import shows from "../../data/shows.json";
 import { useState } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, Navigate } from "react-router-dom";
 
 const ShowTimes = () => {
     const { movieId, theatreId } = useParams();
     const navigate = useNavigate();
 
+    const DAY = 86400000;
+    const [today] = useState(() => new Date());
+
     const dates = [
-        {
-            label: "Today",
-            date: new Date()
-        },
-        {
-            label: "Tomorrow",
-            date: new Date(Date.now() + 86400000)
-        },
-        {
-            label: "Day After Tomorrow",
-            date: new Date(Date.now() + 172800000)
-        }
+        { label: "Today", date: today },
+        { label: "Tomorrow", date: new Date(today.getTime() + DAY) },
+        { label: "Day After Tomorrow", date: new Date(today.getTime() + 2 * DAY) }
     ];
 
-    const [selectedDate, setSelectedDate] = useState(dates[0].date);
+    const [selectedDate, setSelectedDate] = useState(today);
 
     const theatre = theatres.find(
         (theatre) => theatre.id === Number(theatreId)
@@ -32,6 +26,10 @@ const ShowTimes = () => {
     const theatreShows = shows.find(
         (show) => show.theatreId === Number(theatreId)
     );
+
+    if (!theatre || !theatreShows) {
+        return <Navigate to="/" replace />;
+    }
 
     return (
         <div className="show-times">
@@ -47,7 +45,7 @@ const ShowTimes = () => {
                         key={item.label}
                         className={
                             selectedDate.toDateString() ===
-                            item.date.toDateString()
+                                item.date.toDateString()
                                 ? "date-selected"
                                 : ""
                         }
