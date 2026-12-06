@@ -15,9 +15,11 @@ A movie ticket booking web app built with React. Users can browse movies, choose
 - Booking summary with ticket price, 10% convenience fee and total
 - Payment method selection (UPI, Card, Net Banking)
 - Booking confirmation with a generated booking ID
+- Dark cinema-style theme built with CSS variables
+- Responsive layout for desktop, tablet and mobile screens
 - Reusable components (`Navbar`, `MovieCard`) and page-based routing
 
-Payment is simulated for demonstration. No real payment is processed and no data is sent to a server.
+> **Note:** This is a frontend-only project. Payment is simulated, and movies, theatres, showtimes and occupied seats are sample data stored in the project. No real payment is processed and no data is sent to a server.
 
 ## Tech Stack
 
@@ -75,13 +77,13 @@ Open the local URL shown in the terminal (usually http://localhost:5173).
 
 ## Available Scripts
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Starts the development server |
-| `npm run build` | Creates a production build in `dist` |
-| `npm run preview` | Previews the production build locally |
-| `npm run lint` | Runs ESLint |
-| `npm run deploy` | Builds and publishes to the `gh-pages` branch |
+| Command           | What it does                                  |
+| ----------------- | --------------------------------------------- |
+| `npm run dev`     | Starts the development server                 |
+| `npm run build`   | Creates a production build in `dist`          |
+| `npm run preview` | Previews the production build locally         |
+| `npm run lint`    | Runs ESLint                                   |
+| `npm run deploy`  | Builds and publishes to the `gh-pages` branch |
 
 ## Deployment
 
@@ -96,12 +98,29 @@ The app is deployed to GitHub Pages with the `gh-pages` package. `vite.config.js
 
 ## Screenshots
 
+### Home
+
 ![Home page](screenshots/home.png)
+
+### Seat Selection
+
 ![Seat selection](screenshots/seats.png)
-![Booking confirmation](screenshots/confirmation.png)
+
+### Show times
+
+![|Show times](screenshots/showtimes.png)
+
+### Booking Summary
+
+![|Booking Summary](screenshots/booking_summary.png)
+
+### Booking Confirmation
+
+![Booking confirmation](screenshots/booking_confirmation.png)
 
 ## Author
 
 **A Rajeev**
+
 - GitHub: [Rajeev-2024](https://github.com/Rajeev-2024)
 - LinkedIn: [a-rajeev](https://www.linkedin.com/in/a-rajeev-72a9023ba)

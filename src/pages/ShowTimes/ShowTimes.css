@@ -70,31 +70,125 @@
   color: white;
 }
 
+.show-times {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.show-times h1 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.show-times > p {
+  color: var(--muted);
+}
+
+.show-times h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 35px;
+  margin-bottom: 20px;
+}
+
+.date-list,
+.time-list {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.date-list {
+  margin-bottom: 30px;
+}
+
+.date-list button,
+.time-list button {
+  padding: 12px 22px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--surface);
+  color: var(--text);
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.date-list button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.date-list button small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.date-list button:hover,
+.time-list button:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(225, 29, 72, 0.25);
+}
+
+.date-list .date-selected {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.date-list .date-selected small {
+  color: white;
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .show-times {
-    padding: 35px 20px;
+    padding: 16px;
   }
 
   .show-times h1 {
-    font-size: 23px;
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .show-times > p {
+    font-size: 13px;
   }
 
   .show-times h2 {
-    font-size: 18px;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-bottom: 10px;
   }
 
   .date-list,
   .time-list {
-    gap: 10px;
+    gap: 8px;
+  }
+
+  .date-list {
+    flex-wrap: nowrap;
+    margin-bottom: 18px;
   }
 
   .date-list button {
     flex: 1;
-    min-width: 100px;
+    min-width: 0;
+    padding: 8px 4px;
+    font-size: 12px;
+    gap: 2px;
+  }
+
+  .date-list button small {
+    font-size: 11px;
   }
 
   .time-list button {
-    flex: 1;
-    min-width: 120px;
+    flex: 0 0 calc(33.333% - 6px);
+    min-width: 0;
+    padding: 10px 4px;
+    font-size: 12px;
   }
 }

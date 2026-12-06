@@ -148,39 +148,154 @@
   transform: translateY(-2px);
 }
 
-@media (max-width: 768px) {
-  .seat-selection {
-    padding: 35px 15px;
-  }
+.seat-selection {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
 
-  .seat-selection h1 {
-    font-size: 28px;
-  }
+.seat-selection h1 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
 
-  .screen {
-    width: 90%;
-  }
+.booking-details {
+  text-align: center;
+  margin-top: -20px;
+  margin-bottom: 25px;
+  color: var(--muted);
+  font-size: 16px;
+}
 
-  .seat-grid {
-    width: 100%;
-    max-width: 360px;
-    gap: 8px;
-    grid-template-columns: repeat(3, 1fr) 18px repeat(3, 1fr);
-  }
+.screen {
+  width: 60%;
+  max-width: 500px;
+  margin: 20px auto 45px;
+  padding: 14px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 4px;
+  background: linear-gradient(to bottom, rgba(225, 29, 72, 0.3), transparent);
+  border-top: 3px solid var(--accent);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  box-shadow: 0 -12px 40px rgba(225, 29, 72, 0.35);
+}
 
-  .seat {
-    padding: 10px 3px;
-    font-size: 13px;
-  }
+.seat-grid {
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) 28px repeat(3, 1fr);
+  gap: 12px;
+}
 
-  .seat-legend {
-    gap: 15px;
-    flex-wrap: wrap;
-  }
+.seat:nth-child(6n + 4) {
+  grid-column-start: 5;
+}
 
-  .selected-info p {
-    font-size: 15px;
-  }
+.seat {
+  padding: 12px 5px;
+  border: 1px solid var(--border);
+  border-radius: 8px 8px 4px 4px;
+  background-color: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+.seat:hover {
+  transform: scale(1.05);
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.seat.selected {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.seat.occupied {
+  background-color: #22222b;
+  border-color: #22222b;
+  color: #55555f;
+  cursor: not-allowed;
+}
+
+.seat.occupied:hover {
+  transform: none;
+  border-color: #22222b;
+  color: #55555f;
+}
+
+.selected-info {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.selected-info p {
+  font-size: 17px;
+  margin-bottom: 18px;
+  font-weight: 500;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.seat-legend div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.seat-legend p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.legend-seat {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.legend-seat.available {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.legend-seat.selected {
+  background-color: var(--accent);
+}
+
+.legend-seat.occupied {
+  background-color: #22222b;
+}
+
+.continue-btn {
+  padding: 13px 34px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.continue-btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
 }
 
 .price-note {
@@ -193,4 +308,78 @@
 .selected-info .running-total {
   color: var(--gold);
   font-weight: 600;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .seat-selection {
+    padding: 16px 12px;
+  }
+
+  .seat-selection h1 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .booking-details {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: 13px;
+  }
+
+  .screen {
+    width: 80%;
+    margin: 6px auto 26px;
+    padding: 8px;
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .seat-grid {
+    width: 100%;
+    max-width: 320px;
+    gap: 6px;
+    grid-template-columns: repeat(3, 1fr) 14px repeat(3, 1fr);
+  }
+
+  .seat {
+    padding: 8px 2px;
+    font-size: 12px;
+  }
+
+  .price-note {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .selected-info {
+    margin-top: 16px;
+  }
+
+  .selected-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .seat-legend {
+    gap: 14px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+  }
+
+  .seat-legend p {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .legend-seat {
+    width: 14px;
+    height: 14px;
+  }
+
+  .continue-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
 }

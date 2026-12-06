@@ -67,20 +67,108 @@
   border-color: var(--accent-hover);
 }
 
+.payment {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.payment h1 {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.payment-card {
+  width: 500px;
+  max-width: 100%;
+  padding: 30px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.payment-card h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.payment-card button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.payment-card button:hover {
+  border-color: var(--accent);
+}
+
+.payment-card h3 {
+  margin-top: 25px;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.payment-card .payment-selected {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.payment-card .pay-btn {
+  margin-top: 25px;
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  font-weight: 600;
+}
+
+.payment-card .pay-btn:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .payment {
-    padding: 35px 20px;
+    padding: 16px;
   }
 
   .payment h1 {
-    font-size: 28px;
+    font-size: 18px;
+    margin-bottom: 14px;
   }
 
   .payment-card {
-    padding: 25px;
+    width: 100%;
+    padding: 16px;
   }
 
   .payment-card h2 {
-    font-size: 22px;
+    font-size: 17px;
+    margin-bottom: 12px;
+  }
+
+  .payment-card button {
+    margin: 8px 0;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .payment-card h3 {
+    margin-top: 16px;
+    font-size: 17px;
+  }
+
+  .payment-card .pay-btn {
+    margin-top: 16px;
   }
 }

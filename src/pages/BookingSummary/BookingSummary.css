@@ -7,6 +7,70 @@
 .booking-summary h1 {
   font-weight: 700;
   margin-bottom: 30px;
+  text-align: center;
+}
+
+.summary-card {
+  width: 500px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.summary-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.summary-card p {
+  margin: 12px 0;
+  color: var(--muted);
+}
+
+.summary-card hr {
+  margin: 22px 0;
+  border: none;
+  border-top: 1px dashed var(--border);
+}
+
+.summary-card h3 {
+  margin-top: 20px;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.summary-card button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.summary-card button:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.booking-summary {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.booking-summary h1 {
+  font-weight: 700;
+  margin-bottom: 30px;
 }
 
 .summary-card {
@@ -60,24 +124,106 @@
   transform: translateY(-2px);
 }
 
+.booking-summary {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.booking-summary h1 {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  width: 500px;
+  max-width: 100%;
+  padding: 30px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.summary-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.summary-card p {
+  margin: 12px 0;
+  color: var(--muted);
+}
+
+.summary-card hr {
+  margin: 22px 0;
+  border: none;
+  border-top: 1px dashed var(--border);
+}
+
+.summary-card h3 {
+  margin-top: 20px;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.summary-card button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.summary-card button:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .booking-summary {
-    padding: 35px 20px;
+    padding: 16px;
   }
 
   .booking-summary h1 {
-    font-size: 28px;
+    font-size: 18px;
+    margin-bottom: 14px;
   }
 
   .summary-card {
-    padding: 25px;
+    width: 100%;
+    padding: 16px;
   }
 
   .summary-card h2 {
-    font-size: 22px;
+    font-size: 17px;
+    margin-bottom: 12px;
   }
 
   .summary-card p {
-    font-size: 15px;
+    margin: 8px 0;
+    font-size: 13px;
+  }
+
+  .summary-card hr {
+    margin: 14px 0;
+  }
+
+  .summary-card h3 {
+    margin-top: 12px;
+    font-size: 17px;
+  }
+
+  .summary-card button {
+    margin-top: 16px;
+    padding: 12px;
+    font-size: 14px;
   }
 }

@@ -68,20 +68,111 @@
   transform: translateY(-2px);
 }
 
+.booking-confirmation {
+  min-height: 100vh;
+  padding: 60px;
+  background-color: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.confirmation-card {
+  width: 500px;
+  max-width: 100%;
+  padding: 40px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--accent);
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(225, 29, 72, 0.2);
+}
+
+.confirmation-card h1 {
+  margin-bottom: 25px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.confirmation-card p {
+  margin: 13px 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.confirmation-card p:first-of-type {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px dashed var(--gold);
+  border-radius: 8px;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.confirmation-card h3 {
+  margin: 25px 0;
+  padding: 15px 0;
+  font-size: 22px;
+  color: var(--gold);
+  border-top: 1px dashed var(--border);
+  border-bottom: 1px dashed var(--border);
+}
+
+.home-btn {
+  margin-top: 20px;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .booking-confirmation {
-    padding: 35px 20px;
+    padding: 16px;
+    align-items: flex-start;
   }
 
   .confirmation-card {
-    padding: 30px 20px;
+    padding: 24px 16px;
   }
 
   .confirmation-card h1 {
-    font-size: 26px;
+    font-size: 22px;
+    margin-bottom: 14px;
   }
 
   .confirmation-card p {
-    font-size: 15px;
+    margin: 8px 0;
+    font-size: 13px;
+  }
+
+  .confirmation-card p:first-of-type {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .confirmation-card h3 {
+    margin: 16px 0;
+    padding: 12px 0;
+    font-size: 17px;
+  }
+
+  .home-btn {
+    margin-top: 12px;
+    padding: 11px 24px;
+    font-size: 14px;
   }
 }

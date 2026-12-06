@@ -57,40 +57,101 @@
   background-color: var(--accent-hover);
 }
 
+.theatre-selection {
+  padding: 50px 60px;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.theatre-selection h1 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.theatre-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.theatre-card {
+  width: 280px;
+  padding: 22px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.theatre-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(225, 29, 72, 0.25);
+}
+
+.theatre-card h2 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.theatre-card p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.theatre-card button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theatre-card button:hover {
+  background-color: var(--accent-hover);
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .theatre-selection {
-    padding: 25px 16px;
+    padding: 16px;
   }
 
   .theatre-selection h1 {
-    font-size: 22px;
+    font-size: 18px;
+    margin-bottom: 4px;
   }
 
   .theatre-list {
     flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin-top: 20px;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 14px;
   }
 
   .theatre-card {
     width: 100%;
-    max-width: 400px;
-    padding: 16px;
+    max-width: none;
+    padding: 14px;
   }
 
   .theatre-card h2 {
-    font-size: 16px;
-    margin-bottom: 6px;
+    font-size: 15px;
+    margin-bottom: 4px;
   }
 
   .theatre-card p {
-    font-size: 13px;
-    margin-bottom: 12px;
+    font-size: 12px;
+    margin-bottom: 10px;
   }
 
   .theatre-card button {
-    padding: 9px 18px;
-    font-size: 14px;
+    padding: 8px 16px;
+    font-size: 13px;
   }
 }

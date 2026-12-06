@@ -101,50 +101,160 @@
   border-color: var(--accent);
 }
 
-@media (max-width: 768px) {
+.home {
+  width: 100%;
+  background-color: var(--bg);
+  min-height: 100vh;
+}
 
+/* Hero Section */
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 80px;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(225, 29, 72, 0.35), transparent 55%),
+    linear-gradient(135deg, #0b0b0f, #1a1a24);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  max-width: 650px;
+  margin-bottom: 15px;
+  line-height: 1.15;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: var(--muted);
+}
+
+.hero button {
+  padding: 13px 28px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+/* Movies Section */
+
+.movies-section {
+  padding: 40px 60px;
+  scroll-margin-top: 90px;
+}
+
+.movies-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.movie-list {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.search-box,
+.genre-filter {
+  padding: 12px 15px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-box {
+  width: 300px;
+  margin-bottom: 25px;
+}
+
+.search-box::placeholder {
+  color: var(--muted);
+}
+
+.genre-filter {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.search-box:focus,
+.genre-filter:focus {
+  border-color: var(--accent);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
   .hero {
-    min-height: 350px;
-    padding: 40px 25px;
+    min-height: 170px;
+    padding: 24px 16px;
   }
 
   .hero h1 {
-    font-size: 32px;
+    font-size: 22px;
+    margin-bottom: 8px;
   }
 
   .hero p {
-    font-size: 16px;
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .hero button {
+    padding: 10px 18px;
+    font-size: 13px;
   }
 
   .movies-section {
-    padding: 30px 20px;
+    padding: 16px;
+    scroll-margin-top: 70px;
   }
 
   .movies-section h2 {
-    font-size: 24px;
+    font-size: 18px;
+    margin-bottom: 12px;
   }
 
-  .search-box {
-    width: 100%;
-    margin-bottom: 15px;
-  }
-
+  .search-box,
   .genre-filter {
     width: 100%;
     margin-left: 0;
-    margin-bottom: 25px;
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .search-box {
+    margin-bottom: 10px;
+  }
+
+  .genre-filter {
+    margin-bottom: 16px;
   }
 
   .movie-list {
-    justify-content: center;
-    gap: 20px;
-  }
-
-  .movie-card {
-    width: 180px;
-  }
-
-  .movie-poster {
-    height: 250px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 12px;
   }
 }
